@@ -1,0 +1,13 @@
+* {background-color: rgb(192, 192, 192);
+    font-family: "Betania Patmos", cursive;
+    font-weight: 400;
+    font-style: normal;
+  }
+  
+  h3,h4,ul, li,div{
+    background-color: rgb(177, 175, 175);
+  }
+
+#primero {
+  background-color: rgb(185, 185, 185);
+}

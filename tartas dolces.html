@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilo2.css">
+</head>
+<a href="diferentes tipos de tarta.html">
+    <button> TARTAS SALADAS</button>
+</a>
+<a href="index.html">
+    <button> DIFERENTES TIPOS DE TARTAS </button>
+</a>
+<a href="tartas exoticas.html">
+    <button> TARTAS EXOTICAS </button>
+</a>
+
+<body>
+    
+    Los mejores tipos de tartas dulces que podés preparar usando una masa base (ya sea casera o una tapa de tarta comprada) incluyen opciones clásicas y muy fáciles:   
+    <div>
+        <h3>TARTA FRUTAL:</h3>
+    <h4>Base cocida sola, rellena de crema pastelera y decorada con frutas frescas por encima como frutillas, duraznos o kiwi</h4>
+    <h3>TARTA TOFI</h3>
+    <h4>Base de masa horneada con un relleno generoso de dulce de leche y una cobertura firme de chocolate derretido.</h4>
+    <h3>TARTA DE COCO Y DULCE DE LECHE</h3>
+    <h4>Base con una capa de dulce de leche y cubierta con una mezcla horneada de coco rallado, azúcar y huevos.</h4>
+    <h3>TARTA DE RICOTA</h3>
+    <h4>Rellena con una preparación suave de ricota, azúcar, huevo y esencia de vainilla, a veces con ralladura de limón.</h4>
+    <h3>PASTAFROLA</h3>
+    <h4>El clásico argentino de dulce de membrillo o batata con el característico enrejado de masa arriba.</h4>
+    <h3>LEMON PIE</h3>   
+    <h4>Tiene de relleno una crema de limon firme, con la cobertura decorada de un merengue italiano colocada con manga de cocina y quemado levemente con un soplete</h4>
+    <h3>TARTA DE RICOTA Y LIMON</h3>
+    <h4>El relleno contiene una crema homogénea hecha procesando o batiendo ricota bien escurrida, azúcar, huevos, esencia de vainilla y ralladura de limón. El relleno se vuelca sobre la masa cruda y se cocina todo junto en el horno hasta que el centro esté firme. Se sirve fría y espolvoreada con azúcar impalpable.</h4>
+    </div>
+    <div class="carrusel-contenedor">
+        <div class="carrusel" id="carrusel">
+            <div class="diapositiva">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKeASzeAgM53gr9cntGQyBLbc0W_GwIQJFGrW4THLg5MRZrihOIpdzRJs&s=10" alt="Imagen 1">
+            </div>
+            <div class="diapositiva">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLlCq2C4lJyiylLdNJvZnxXCFsYZvMkR8ZKhApOTGwyqFNtmDElwnoXhAq&s=10" alt="Imagen 2">
+            </div>
+            <div class="diapositiva">
+              <img src= "https://www.encasacookingspace.com/wp-content/uploads/2019/04/Tarta-de-coco-y-dulce-de-leche-5.jpg" alt="Imagen 3">
+            </div>
+            <div class="diapositiva">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmSlNGCPZdlJAj0jM_U8-UJZ4tgSucFzxON0ys92NMZDo2Pb45TAnR4lVr&s=10" alt="Imagen 3" >
+            </div>
+  
+          </div>
+       
+          <button class="boton-carrusel anterior" onclick="mover(-1)">&#10094;</button>
+          <button class="boton-carrusel siguiente" onclick="mover(1)">&#10095;</button>
+        </div>
+</body>
+<script>
+    let indiceActual = 0;
+  
+    function mover(direccion) {
+      const diapositivas = document.querySelectorAll('.diapositiva');
+      const totalDiapositivas = diapositivas.length;
+     
+      indiceActual += direccion;
+  
+      if (indiceActual >= totalDiapositivas) {
+        indiceActual = 0;
+      } else if (indiceActual < 0) {
+        indiceActual = totalDiapositivas - 1;
+      }
+  
+      const carrusel = document.getElementById('carrusel');
+      carrusel.style.transform = `translateX(-${indiceActual * 100}%)`;
+    }
+  </script>
+ 
+ 
+ 
+ 
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

@@ -1,0 +1,81 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilo2.css">
+</head>
+<body>
+    <a href="diferentes tipos de tarta.html">
+        <button> TARTAS SALADAS</button>
+    </a>
+    <a href="index.html">
+        <button> DIFERENTES TIPOS DE TARTAS </button>
+    </a>
+    <a href="tartas dolces.html">
+        <button> TARTAS DULCES </button>
+    </a>
+    
+    <h3>TARTAS EXOTICAS</h3>
+    
+    <div><h4>MANGO Y MARACUYA</h4>
+        <h3>una capa de cremoso de maracuya coronada con compota o jalea de mango fresco picada en cubos pequeño</h3>
+        <h4>GUAYABA Y QUESO CREMA</h4>
+         <h3> una base sedosa de cheesecake horneado o frio y, por encima, una generosa capa de mermelada o ate de guayaba natural</h3>
+        <h4>TE MATCHA Y FRUTAS EXOTICAS</h4>
+         <h3> una mousse ligera de te de matcha que esconde en su interior un corazon liquido o gelificado de fruta de dragon o kiwi </h3> 
+        <h4>CHOCOLATE BLANCO, LIMA Y CARDAMOMO</h4>
+         <h3> un ganache sedoso de chocolate blanco infusionado con vainas de cardamomo, combinado con una fina capa de curp o crema acida de lima</h3>
+         <h4>TARTA DE HIGO, MIEL Y QUESO DE CABRA</h4>
+        <h3>Una opción sofisticada que equilibra el toque dulce y floral de la miel con la intensidad del queso de cabra y la textura sutil del higo fresco.</h3>
+        <h4>TARTA DE SESAMO NEGRO Y FRAMBUESA</h4> 
+        <h3>El sesamo negro aporta un color gris oscuro y un sabor tostado y terroso que contrasta la acidez y el rojo intenso </h3>   
+         <h4>TARTA DE HIBISCUS Y QUESO MASCARPONE</h4>
+         <h3>El color rojo del hibiscus se traslada al glaseado brillante, aportando una acidez similar a los frutos rojos que contrasta con el queso </h3>
+    </div>
+   
+   
+    <div class="carrusel-contenedor">
+      <div class="carrusel" id="carrusel">
+          <div class="diapositiva">
+            <img src="https://www.tictacyummy.com/wp-content/uploads/2019/10/PortadaWeb-3.jpg" alt="Imagen 1">
+          </div>
+          <div class="diapositiva">
+            <img src="https://www.debic.com/sites/default/files/2024-09/20230320_Debic_Cheesecake_Vrijstaand12753_TIF.Jpg" alt="Imagen 2">
+          </div>
+          <div class="diapositiva">
+            <img src= "https://camilamarcias.com/wp-content/uploads/2019/02/hibiscus-4-1.jpg" alt="Imagen 3">
+          </div>
+          <div class="diapositiva">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmSlNGCPZdlJAj0jM_U8-UJZ4tgSucFzxON0ys92NMZDo2Pb45TAnR4lVr&s=10" alt="Imagen 3" >
+          </div>
+
+        </div>
+     
+        <button class="boton-carrusel anterior" onclick="mover(-1)">&#10094;</button>
+        <button class="boton-carrusel siguiente" onclick="mover(1)">&#10095;</button>
+      </div>
+</body>
+<script>
+  let indiceActual = 0;
+
+  function mover(direccion) {
+    const diapositivas = document.querySelectorAll('.diapositiva');
+    const totalDiapositivas = diapositivas.length;
+   
+    indiceActual += direccion;
+
+    if (indiceActual >= totalDiapositivas) {
+      indiceActual = 0;
+    } else if (indiceActual < 0) {
+      indiceActual = totalDiapositivas - 1;
+    }
+
+    const carrusel = document.getElementById('carrusel');
+    carrusel.style.transform = `translateX(-${indiceActual * 100}%)`;
+  }
+</script>
+</html>

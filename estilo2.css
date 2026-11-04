@@ -1,0 +1,73 @@
+* {background-color: rgb(238, 229, 178);
+    font-family: "Betania Patmos", cursive;
+    font-weight: 400;
+    font-style: normal;
+  }
+  
+  h3, h4, div{
+    background-color: rgb(238, 230, 183);
+  }
+
+#primero {
+  background-color: rgb(245, 197, 255);
+}
+ 
+#principal {
+  background-color: darkred;
+}
+
+/* Contenedor principal del carrusel */
+.carrusel-contenedor {
+  position: relative;
+  width: 100%;
+  max-width: 500px;
+  margin: 20px auto 20px 0; /* Alineado a la izquierda */
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+/* Tira que contiene las diapositivas en horizontal */
+.carrusel {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+/* Cada diapositiva individual */
+.diapositiva {
+  min-width: 100%;
+  box-sizing: border-box;
+}
+
+/* Ajuste de las imágenes */
+.diapositiva img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Botones de navegación */
+.boton-carrusel {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(255, 150, 215, 0.5);
+  color: white;
+  border: none;
+  font-size: 24px;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.boton-carrusel:hover {
+  background-color: rgba(247, 11, 255, 0.8);
+}
+
+.anterior {
+  left: 10px;
+}
+
+.siguiente {
+  right: 10px;
+}
